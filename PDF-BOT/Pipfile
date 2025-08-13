@@ -1,0 +1,29 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+sockets = "*"
+streamlit = "*"
+langchain = "*"
+langchain-openai = "*"
+openai = "*"
+chromadb = "*"
+pypdf = "*"
+torch = "*"
+numpy = "*"
+pandas = "*"
+langchain-community = "*"
+sentence-transformers = "*"
+nest-asyncio = "*"
+langchain-huggingface = "*"
+cassio = "*"
+datasets = "*"
+tiktoken = "*"
+pypdf2 = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"

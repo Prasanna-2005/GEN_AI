@@ -1,0 +1,17 @@
+streamlit
+langchain
+langchain-openai
+openai
+chromadb
+tiktoken
+pypdf
+torch
+sentence-transformers
+numpy
+pandas
+openpyxl
+xlrd
+tabulate
+wheel
+setuptools
+langchain_community

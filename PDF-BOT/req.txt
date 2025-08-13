@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-openai
+openai
+chromadb
+PyPDF2
+torch
+numpy
+pandas
+wheel
+setuptools
+langchain_community
+cassio
+datasets
+tiktoken
