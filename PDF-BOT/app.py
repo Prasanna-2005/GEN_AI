@@ -38,7 +38,7 @@ if uploaded_file is not None:
         model="mistralai/mistral-7b-instruct", 
         temperature=0.1,
         verbose=True,
-        openai_api_key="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",     
+        openai_api_key="",     
         openai_api_base="https://openrouter.ai/api/v1"
     )
     
